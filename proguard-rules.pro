@@ -1,0 +1,2 @@
+-keep class com.jarvis.ai.model.** { *; }
+-dontwarn kotlin.coroutines.**

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JARVIS AI</string>
+    <string name="wake_channel_name">JARVIS Wake Word Service</string>
+    <string name="wake_channel_desc">Persistent notification while background Hey Jarvis listening is enabled.</string>
+    <string name="boot_channel_name">JARVIS Startup Reminder</string>
+    <string name="boot_channel_desc">Notifies you to resume background listening after reboot when Android restricts auto-start.</string>
+    <string name="notif_listening_title">JARVIS is listening for "Hey Jarvis"</string>
+    <string name="notif_listening_text">Microphone service is active in the foreground. Tap to open or stop.</string>
+    <string name="notif_paused_title">JARVIS listening paused</string>
+    <string name="notif_paused_text">Another app or interruption paused the microphone. Tap to resume.</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_command">Speak Now</string>
+</resources>
